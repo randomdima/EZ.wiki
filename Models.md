@@ -1,4 +1,4 @@
-## [**Todo**](#todo)
+## [**Todo** model](#todo)
 
 Minimal model of Todos.
 
